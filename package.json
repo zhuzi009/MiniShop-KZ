@@ -1,0 +1,11 @@
+{
+  "name": "minishop-kz",
+  "private": true,
+  "scripts": {
+    "test": "node docs/test.js",
+    "screenshots": "node docs/make_screenshots.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.55.0"
+  }
+}
